@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { add, subtract, multiply } from "./math.js";
+import { add, subtract, multiply, divide } from "./math.js";
 
 describe("add", () => {
   it("adds two positive numbers", () => {
@@ -40,5 +40,23 @@ describe("multiply", () => {
 
   it("handles zero", () => {
     expect(multiply(5, 0)).toBe(0);
+  });
+});
+
+describe("divide", () => {
+  it("divides two positive numbers", () => {
+    expect(divide(10, 2)).toBe(5);
+  });
+
+  it("handles negative divisor", () => {
+    expect(divide(10, -2)).toBe(-5);
+  });
+
+  it("returns decimal when not evenly divisible", () => {
+    expect(divide(7, 2)).toBe(3.5);
+  });
+
+  it("throws error when dividing by zero", () => {
+    expect(() => divide(5, 0)).toThrow("Cannot divide by zero");
   });
 });
