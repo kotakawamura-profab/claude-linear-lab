@@ -1,0 +1,19 @@
+{
+  "name": "claude-linear-lab",
+  "version": "1.0.0",
+  "description": "Linear → AI → PR 自動化の実験プロジェクト",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
