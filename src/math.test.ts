@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { add, subtract, divide } from "./math.js";
+import { add, subtract, multiply, divide } from "./math.js";
 
 describe("add", () => {
   it("adds two positive numbers", () => {
@@ -22,6 +22,24 @@ describe("subtract", () => {
 
   it("returns negative when second is larger", () => {
     expect(subtract(3, 10)).toBe(-7);
+  });
+});
+
+describe("multiply", () => {
+  it("multiplies two positive numbers", () => {
+    expect(multiply(3, 4)).toBe(12);
+  });
+
+  it("handles negative numbers", () => {
+    expect(multiply(-2, 3)).toBe(-6);
+  });
+
+  it("handles two negative numbers", () => {
+    expect(multiply(-3, -4)).toBe(12);
+  });
+
+  it("handles zero", () => {
+    expect(multiply(5, 0)).toBe(0);
   });
 });
 
